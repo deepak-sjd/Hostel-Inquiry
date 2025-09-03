@@ -10,7 +10,6 @@ This is a **basic Java console application** that displays hostel-related inform
 - User-friendly text-based menu
 
 ## 🛠️ Technologies Used
-- Java (JDK 8+)
 - OOP (Object-Oriented Programming)
 - Command-line interface (CLI)
 
